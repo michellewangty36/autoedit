@@ -1,0 +1,14 @@
+{
+  "about": "Style pack, end of November 2026: the 'documentary realism' / phone-first cinematic look, true-to-life colours, one gentle film grade, calm long shots and real sound.",
+  "styles": {
+    "documentary": {
+      "extends": "cinematic",
+      "desc": "Documentary realism: true-to-life colours with one gentle film grade, light grain, calm long shots, real sound kept, no black bars",
+      "clip": 4.0, "photo": 3.6, "tr": 0.35,
+      "transitions": ["fade", "dissolve", "fade", "fadeblack"],
+      "grade": "eq=contrast=1.05:saturation=0.9:gamma=0.98,colorbalance=rs=-0.02:bs=0.03:rh=0.03:bh=-0.02",
+      "grain": 3, "vignette": true, "letterbox": false, "slowmo": false,
+      "keep_speech": true, "voice": 1.0, "music": 0.3, "mood": "cinematic"
+    }
+  }
+}

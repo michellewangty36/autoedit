@@ -122,6 +122,7 @@ AutoEdit has a free AI built in that looks at every shot and understands what's 
 - **Festive**: for Christmas and the holidays, with a warm golden glow, cosy reds, sparkly white flashes and bright happy music.
 - **Colourpop**: the "moody with a pop" look, almost black and white with only reds and pinks staying bright, plus soft fades.
 - **Neon**: neon cyberpunk, with deep shadows, glowing magenta and cyan, and quick beat cuts. Great for city nights.
+- **Documentary**: the documentary-realism look, with true-to-life colours, one gentle film grade, light grain, calm longer shots, and real sound kept. There are no black bars.
 
 ## Tips
 
