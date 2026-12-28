@@ -1,0 +1,13 @@
+{
+  "about": "Style pack, end of December 2026: 'Luminous Blue', the 2027 colour of the year. A cool cobalt-blue wash with bright whites and warm skin kept.",
+  "styles": {
+    "cobalt": {
+      "extends": "vlog",
+      "desc": "Cobalt blue (2027 colour of the year): cool electric-blue shadows, crisp bright whites, punchy contrast, smooth slides",
+      "clip": 2.8, "photo": 2.8, "tr": 0.45,
+      "transitions": ["smoothleft", "dissolve", "slideup", "fade", "smoothright"],
+      "grade": "eq=contrast=1.12:saturation=1.15:gamma=0.98,colorbalance=rs=-0.06:gs=-0.02:bs=0.16:rm=-0.03:bm=0.08:rh=0.02:bh=0.03",
+      "grain": 0, "vignette": true, "mood": "cinematic"
+    }
+  }
+}

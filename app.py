@@ -33,7 +33,7 @@ STYLE_CHOICES = [("Auto (let it decide)", "auto")] + [
 STYLE_ONLY = [(f"{k.capitalize()}", k) for k in autoedit.STYLES]
 STYLE_EMOJI = {"auto": "✨", "vlog": "🎥", "travel": "✈️", "cinematic": "🎬", "film": "🎞️", "reels": "📱",
                "chill": "🌿", "velocity": "⚡", "clean": "🤍", "cozy": "☕", "spooky": "🎃", "throwback": "📼",
-               "y2k": "💿", "moody": "🌧️", "dreamy": "🌸", "festive": "🎄", "colourpop": "🌹", "neon": "🌃", "documentary": "📹"}
+               "y2k": "💿", "moody": "🌧️", "dreamy": "🌸", "festive": "🎄", "colourpop": "🌹", "neon": "🌃", "documentary": "📹", "cobalt": "💙"}
 def style_buttons():
     mine = [k for k, v in autoedit.STYLES.items() if v.get("ref_q") is not None]
     std = [k for k in autoedit.STYLES if k not in mine and k != "reels"]

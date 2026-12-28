@@ -123,6 +123,7 @@ AutoEdit has a free AI built in that looks at every shot and understands what's 
 - **Colourpop**: the "moody with a pop" look, almost black and white with only reds and pinks staying bright, plus soft fades.
 - **Neon**: neon cyberpunk, with deep shadows, glowing magenta and cyan, and quick beat cuts. Great for city nights.
 - **Documentary**: the documentary-realism look, with true-to-life colours, one gentle film grade, light grain, calm longer shots, and real sound kept. There are no black bars.
+- **Cobalt**: "Luminous Blue", the 2027 colour of the year, with cool electric-blue shadows, crisp bright whites, punchy contrast and smooth slides.
 
 ## Tips
 
